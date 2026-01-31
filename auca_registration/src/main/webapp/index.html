@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Servlet Assignments - Home</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding: 20px;
+        }
+        .container {
+            background: white;
+            border-radius: 15px;
+            box-shadow: 0 20px 60px rgba(0, 0, 0, 0.3);
+            overflow: hidden;
+            max-width: 800px;
+            width: 100%;
+        }
+        .header {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 40px;
+            text-align: center;
+        }
+        .header h1 {
+            font-size: 32px;
+            margin-bottom: 10px;
+        }
+        .header p {
+            font-size: 16px;
+            opacity: 0.9;
+        }
+        .content {
+            padding: 40px;
+        }
+        .welcome {
+            font-size: 24px;
+            color: #333;
+            margin-bottom: 30px;
+            text-align: center;
+        }
+        .assignments {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 20px;
+            margin-bottom: 30px;
+        }
+        .assignment-card {
+            background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
+            padding: 25px;
+            border-radius: 10px;
+            text-align: center;
+            transition: transform 0.3s, box-shadow 0.3s;
+            border-left: 4px solid #667eea;
+        }
+        .assignment-card:nth-child(2) {
+            border-left-color: #f5576c;
+        }
+        .assignment-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 20px rgba(0, 0, 0, 0.1);
+        }
+        .assignment-card h2 {
+            font-size: 20px;
+            color: #333;
+            margin-bottom: 15px;
+        }
+        .assignment-card p {
+            color: #666;
+            font-size: 14px;
+            margin-bottom: 20px;
+            line-height: 1.5;
+        }
+        .btn {
+            display: inline-block;
+            padding: 12px 30px;
+            border-radius: 5px;
+            text-decoration: none;
+            font-weight: bold;
+            transition: transform 0.2s;
+            border: none;
+            cursor: pointer;
+            font-size: 14px;
+        }
+        .btn-primary {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+        }
+        .btn-secondary {
+            background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);
+            color: white;
+        }
+        .btn:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+        }
+        .info {
+            background: #f0f0f0;
+            padding: 20px;
+            border-radius: 10px;
+            margin-top: 30px;
+            border-left: 4px solid #667eea;
+        }
+        .info h3 {
+            color: #333;
+            margin-bottom: 10px;
+        }
+        .info ul {
+            margin-left: 20px;
+            color: #666;
+            line-height: 1.8;
+        }
+        @media (max-width: 600px) {
+            .assignments {
+                grid-template-columns: 1fr;
+            }
+            .header h1 {
+                font-size: 24px;
+            }
+            .content {
+                padding: 20px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>Servlet Assignments</h1>
+            <p>Learn how to build dynamic web applications with Java Servlets</p>
+        </div>
+        <div class="content">
+            <div class="welcome">
+                <h2>Welcome to the Assignments Portal!</h2>
+            </div>
+            <div class="assignments">
+                <div class="assignment-card">
+                    <h2>🔐 Assignment 1</h2>
+                    <p><strong>Login Servlet</strong><br>
+                    Validate username and password. Check password strength (minimum 8 characters).</p>
+                    <a href="login.html" class="btn btn-primary">Go to Login</a>
+                </div>
+                <div class="assignment-card">
+                    <h2>🔀 Assignment 2</h2>
+                    <p><strong>Send Redirect</strong><br>
+                    Use sendRedirect to redirect users to Google search with custom queries.</p>
+                    <a href="redirect.html" class="btn btn-secondary">Go to Redirect</a>
+                </div>
+            </div>
+            <div class="info">
+                <h3>📝 Assignment Details:</h3>
+                <ul>
+                    <li><strong>Assignment 1 (Login Servlet):</strong>
+                        <ul>
+                            <li>If password &lt; 8 characters: "Hello [username], your password is weak. Try a strong one."</li>
+                            <li>If password ≥ 8 characters: "Welcome [username]"</li>
+                        </ul>
+                    </li>
+                    <li><strong>Assignment 2 (Send Redirect):</strong>
+                        <ul>
+                            <li>Enter a search query and redirect to Google search results using sendRedirect()</li>
+                        </ul>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
